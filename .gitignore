@@ -1,0 +1,7 @@
+# Les images extraites restent locales ; l'archive ZIP peut être versionnée.
+/data/butterflies/Curated_GS_Cuthill/
+/data/butterflies/__MACOSX/
+/data/butterflies/.gitattributes
+
+# Fichiers auxiliaires créés par macOS.
+.DS_Store
